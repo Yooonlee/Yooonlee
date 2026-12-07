@@ -1,39 +1,45 @@
-<div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=120&text=KyeongYoon's%20Github&animation=&fontColor=000000&fontSize=70" />
-</div>
+# Kyeongyoon Lee
 
-<div style="text-align: left;"> 
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks </h2> 
-    <br> 
-    <div style="text-align: left;"> 
-        <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=C&logoColor=white">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white">
-        <br/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white">
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white">
-        <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=white">
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white">
-        <br/>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=Linux&logoColor=white">
-        <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=Spring&logoColor=white">
-    </div>
-</div>
+M.S. student at [AIM Lab](https://aim.skku.edu/), Sungkyunkwan University (SKKU), researching efficient multimodal (audio-visual) LLMs, token reduction, and video understanding.
 
-<div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> 
-    <br> 
-    <div style="text-align: left;"> 
-        <a href="mailto:lky3685@gmail.com">
-            <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail"/>
-        </a>
-    </div> 
-    <br> 
-</div>
+[![Homepage](https://img.shields.io/badge/Homepage-yooonlee.github.io-0D9488?style=flat-square)](https://yooonlee.github.io/)
+[![AIM Lab](https://img.shields.io/badge/AIM%20Lab-SKKU-1677C2?style=flat-square)](https://aim.skku.edu/)
+[![Email](https://img.shields.io/badge/Email-lky3685%40skku.edu-2563EB?style=flat-square)](mailto:lky3685@skku.edu)
 
-<div style="text-align: left;"> 
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> 
-    <div style="text-align: left;"> 
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Yooonlee&show_icons=true&theme=radical" width="400" height="180" alt="GitHub Stats"/>
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Yooonlee&layout=compact&theme=radical" width="400" height="180" alt="Top Languages"/>
-    </div> 
-</div>
+## Research Interests
+
+- **Efficient Multimodal LLMs** — Joint reasoning across audio, vision, and language for long, dynamic real-world contexts.
+- **Token Reduction & Compression** — Reducing prefill compute and KV-cache overhead in omni-modal models while preserving task-relevant evidence.
+- **Video Understanding** — Temporal representations, video moment retrieval, and hierarchical multimodal memory.
+
+## News
+
+- **`2026.12`** — [**A-PACK**](https://aim-skku.github.io/A-PACK/) (*Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression*) accepted to **AAAI 2027**.
+- **`2026.08`** — [*Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources*](https://openreview.net/forum?id=zUbZRx1YeP) accepted to **EMNLP 2026 (Main)**.
+- **`2026.06`** — [*Hierarchical Multimodal Memory for Training-Free Video Moment Retrieval*](https://yooonlee.github.io/files/publications/hierarchical-multimodal-memory-kdd2026.pdf) accepted to **RespMultimodal'26 (KDD 2026 Workshop)**.
+
+## Selected Publications
+
+> Full list of publications and projects on my [homepage](https://yooonlee.github.io/#publications).
+
+- **`arXiv 2026`** · **Extreme Omnimodal Video Token Reduction via State-Space Scanning (OmniMAC)** *(First Author)*  
+  **Kyeongyoon Lee**, Soyun Choi, Jaehyuk Yeon, Aecheon Jung, Josep Marques, Youngeun Kim, Sungeun Hong  
+  [Project Page](https://aim-skku.github.io/OmniMAC/)
+
+- **`AAAI 2027`** · **Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression (A-PACK)** *(First Author)*  
+  **Kyeongyoon Lee**, Hongyeob Kim, Youngeun Kim, Sungeun Hong  
+  [Project Page](https://aim-skku.github.io/A-PACK/) · [arXiv](https://arxiv.org/abs/2608.08794)
+
+- **`EMNLP 2026 Main`** · **Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources**  
+  Oh Hyun-Bin, Kazuki Shimada, Yuhta Takida, Kim Sung-Bin, Toshimitsu Uesaka, Takashi Shibuya, **Kyeongyoon Lee**, Tae-Hyun Oh, Yuki Mitsufuji  
+  [Project Page](https://st-audiolm.github.io/) · [arXiv](https://arxiv.org/abs/2606.14141) · [OpenReview](https://openreview.net/forum?id=zUbZRx1YeP)
+
+- **`KDD 2026 Workshop`** · **Hierarchical Multimodal Memory for Training-Free Video Moment Retrieval** *(First Author)*  
+  **Kyeongyoon Lee**, Hongyeob Kim, Sungeun Hong  
+  [PDF](https://yooonlee.github.io/files/publications/hierarchical-multimodal-memory-kdd2026.pdf)
+
+## Contact
+
+- **Homepage:** [yooonlee.github.io](https://yooonlee.github.io/)
+- **Email:** [lky3685@skku.edu](mailto:lky3685@skku.edu)
+- **Lab:** [AIM Lab, Sungkyunkwan University (SKKU)](https://aim.skku.edu/)
